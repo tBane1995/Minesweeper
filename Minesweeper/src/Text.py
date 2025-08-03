@@ -4,8 +4,8 @@ import sdl2
 import sdl2.ext
 import sdl2.ext.ttf
 
-from sources import Window
-from sources import Theme
+from src import Window
+from src import Theme
 
 def text_width(text: str, font_manager: sdl2.ext.FontManager, character_size: int) -> int:
 

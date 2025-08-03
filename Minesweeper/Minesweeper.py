@@ -10,16 +10,16 @@ import time
 
 sdl2.ext.init()
 
-from sources import Window
-from sources import Theme
-from sources import Button
-from sources import Text
+from src import Window
+from src import Theme
+from src import Button
+from src import Text
 
-from sources import Game
-from sources import Themes
-from sources import Instructions
-from sources import Credits
-from sources import Menu
+from src import Game
+from src import Themes
+from src import Instructions
+from src import Credits
+from src import Menu
 
 def exit():
     sdl2.ext.quit()

@@ -5,10 +5,10 @@ import sdl2.ext
 import sdl2.sdlttf
 import sdl2.sdlimage
 
-from sources import Window
-from sources import Theme
-from sources import Button
-from sources import Text
+from src import Window
+from src import Theme
+from src import Button
+from src import Text
 
 class Themes:
     def __init__(self):

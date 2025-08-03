@@ -4,7 +4,7 @@ import sdl2.ext
 import sdl2.ext.ttf
 import sdl2.sdlimage
 
-from sources import Window
+from src import Window
 
 current_theme: int
 

@@ -3,7 +3,7 @@ import sys
 import sdl2
 import sdl2.ext
 
-from sources import Theme
+from src import Theme
 
 window = sdl2.ext.Window
 renderer = sdl2.ext.Renderer

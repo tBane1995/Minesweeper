@@ -6,8 +6,8 @@ import sdl2.sdlttf
 import sdl2.sdlimage
 import time
 
-from sources import Window
-from sources import Theme
+from src import Window
+from src import Theme
 
 ButtonStates = ["idle", "hover", "press"]
 
